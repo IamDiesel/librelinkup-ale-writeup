@@ -31,7 +31,7 @@ Diese Bausteine würden den Text in ein schlüsselfertiges Werkzeug zur Umgehung
 
 ## Zugehöriges Projekt
 
-Die praktische Umsetzung — eine schlanke Android- & Wear-OS-App, die den eigenen Glukosewert liest und auf der Uhr anzeigt — liegt in einem **separaten** Repository:
+Die praktische Umsetzung, eine Android-, Wear-OS- und Android-Auto-App rund um den eigenen Glukosewert (Anzeige, Vorschau, Alarme, Tagebuch und Auswertung), liegt in einem **separaten** Repository:
 
 - **GlucoBridge** — *([GlucoBridge](https://github.com/IamDiesel/GlucoBridge))*
 
